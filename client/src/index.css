@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global base styles will be added here in future milestones.
+ * Keep component-specific styles inside their own component files
+ * using Tailwind classes — avoid writing raw CSS unless absolutely needed.
+ */

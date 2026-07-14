@@ -1,0 +1,27 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ── Build Outputs ─────────────────────────────────────────────────────────────
+client/dist/
+client/build/
+
+# ── Environment Variables (NEVER commit) ──────────────────────────────────────
+.env
+client/.env
+server/.env
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.swp
+
+# ── Vite ─────────────────────────────────────────────────────────────────────
+client/.vite/
